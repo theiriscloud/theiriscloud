@@ -10,7 +10,7 @@
 
 ### about me
 
-- 🌱 currently learning **Laravel, Python, JavaScript**
+- 🌱 building web apps with **Laravel, Python, JavaScript**
 - 🔭 my latest project: **[habit-tracker](https://github.com/theiriscloud/habit-tracker-with-notes)** – glassmorphism UI, mood notes, analytics
 - 💡 love **clean design, meaningful UX, and organized code**
 
